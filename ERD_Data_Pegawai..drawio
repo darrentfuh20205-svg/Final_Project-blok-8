@@ -1,0 +1,114 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Halaman-1" id="QiKzkcqcnf3_sNLiG3oV">
+    <mxGraphModel dx="1030" dy="704" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-10" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="120" width="120" x="360" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-6" parent="wfoYxtjgdV52YAvd8dSM-10" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;JABATAN&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-9" parent="wfoYxtjgdV52YAvd8dSM-10" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;PK kode_jabatan&lt;/div&gt;&lt;div&gt;nama_jabatan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-12" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="120" width="120" x="160" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-4" parent="wfoYxtjgdV52YAvd8dSM-12" style="rounded=0;whiteSpace=wrap;html=1;" value="DEPARTEMEN" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-11" parent="wfoYxtjgdV52YAvd8dSM-12" style="rounded=0;whiteSpace=wrap;html=1;" value="PK kode_departemen&lt;br&gt;nama_departemen" vertex="1">
+          <mxGeometry height="60" width="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-14" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="120" width="120" x="560" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-3" parent="wfoYxtjgdV52YAvd8dSM-14" style="rounded=0;whiteSpace=wrap;html=1;" value="STATUS_PENGAWAI" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-13" parent="wfoYxtjgdV52YAvd8dSM-14" style="rounded=0;whiteSpace=wrap;html=1;" value="PK kode_status&lt;br&gt;status_pegawai" vertex="1">
+          <mxGeometry height="60" width="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-16" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="120" width="120" x="360" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-2" parent="wfoYxtjgdV52YAvd8dSM-16" style="rounded=0;whiteSpace=wrap;html=1;" value="JENIS_KELAMIN" vertex="1">
+          <mxGeometry height="60" width="120" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-15" parent="wfoYxtjgdV52YAvd8dSM-16" style="rounded=0;whiteSpace=wrap;html=1;" value="PK kode_jk&lt;br&gt;jenis_kelamin" vertex="1">
+          <mxGeometry height="60" width="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-18" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="200" width="200" x="320" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-5" parent="wfoYxtjgdV52YAvd8dSM-18" style="rounded=0;whiteSpace=wrap;html=1;" value="PENGAWAI" vertex="1">
+          <mxGeometry height="60" width="200" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-17" parent="wfoYxtjgdV52YAvd8dSM-18" style="rounded=0;whiteSpace=wrap;html=1;" value="PK id_pegawai&lt;br&gt;nama_pegawai&lt;br&gt;alamat&lt;br&gt;no_hp&lt;br&gt;FK kode_jabatan&lt;br&gt;FK kode_departemen&lt;br&gt;FK kode_status&lt;br&gt;FK kode_jk" vertex="1">
+          <mxGeometry height="140" width="200" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-19" edge="1" parent="1" source="wfoYxtjgdV52YAvd8dSM-5" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="wfoYxtjgdV52YAvd8dSM-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="510" y="360" as="sourcePoint" />
+            <mxPoint x="420" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-29" connectable="0" parent="wfoYxtjgdV52YAvd8dSM-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.02" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-36" connectable="0" parent="wfoYxtjgdV52YAvd8dSM-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="menempati" vertex="1">
+          <mxGeometry relative="1" x="0.02" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-21" edge="1" parent="1" source="wfoYxtjgdV52YAvd8dSM-3" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="wfoYxtjgdV52YAvd8dSM-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="490" as="sourcePoint" />
+            <mxPoint x="520" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-27" connectable="0" parent="wfoYxtjgdV52YAvd8dSM-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.0312" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-34" connectable="0" parent="wfoYxtjgdV52YAvd8dSM-21" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="berstatus" vertex="1">
+          <mxGeometry relative="1" x="-0.0575" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-23" edge="1" parent="1" source="wfoYxtjgdV52YAvd8dSM-2" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="wfoYxtjgdV52YAvd8dSM-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="590" as="sourcePoint" />
+            <mxPoint x="520" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-32" connectable="0" parent="wfoYxtjgdV52YAvd8dSM-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="memiliki" vertex="1">
+          <mxGeometry relative="1" x="-0.23" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-24" edge="1" parent="1" source="wfoYxtjgdV52YAvd8dSM-4" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=2;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="wfoYxtjgdV52YAvd8dSM-17" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="470" y="590" as="sourcePoint" />
+            <mxPoint x="280" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-28" connectable="0" parent="wfoYxtjgdV52YAvd8dSM-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.1585" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wfoYxtjgdV52YAvd8dSM-31" connectable="0" parent="wfoYxtjgdV52YAvd8dSM-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="berada di" vertex="1">
+          <mxGeometry relative="1" x="0.2549" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
